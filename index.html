@@ -13,18 +13,18 @@
         <h1>My IT support portfolio</h1>
         <nav>
           <ul>
-            <li> <a href="#">Home</a></li>
-            <li><a href="#">About Me</a></li>
-            <li><a href="#">Skills</a></li>
-            <li><a href="#">projects</a></li>
-            <li><a href="#">Contacts</a></li>
+            <li> <a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#project">Projects</a></li>
+            <li><a href="#footer">Contacts</a></li>
           </ul>
         </nav>
       </div>
     </header>
     <main>
       <!-- hero section  -->
-      <section class="hero">
+      <section id="home" class="hero">
         <div class="container">
           <div class="hero-text">
             <h1 class="hero-title"> IT SUPPORT AND NETWORK SPECIALIST</h1>
@@ -41,28 +41,40 @@
         <div class="container">
           <!-- card 01 -->
           <div class="card">
-            <div class="card-badge"></div>
+            <div class="card-badge">
+              <img src="assets/images/card1.png" alt="card1.img">
+            </div>
+            <div class="card-content">
             <h3>Technical Skills</h3>
             <p>Networking, servers, troubleshooting and cloud solution</p>
+            </div>
           </div>
           <!-- card 02 -->
           <div class="card">
-            <div class="card-badge"></div>
+            <div class="card-badge">
+              <img src="assets/images/card2.png" alt="card2.img">
+            </div>
+            <div class="card-content">
             <h3>Certifications</h3>
-            <p>Comptia, Microsoft and Cisco learning path</p>
+            <p>Comptia, Microsoft and cloud Azure</p>
+            </div>
           </div>
           <!-- card 03 -->
           <div class="card">
-            <div class="card-badge"></div>
+            <div class="card-badge">
+              <img src="assets/images/card3.png" alt="card3.img">
+            </div>
+            <div class="card-content">
             <h3>Recent Project</h3>
             <p>Support deployments, upgrades and infrastructure solution</p>
+            </div>
           </div>
           </div>
         </div>
       </section>
 
       <!-- about section  -->
-      <section class="about">
+      <section id="about" class="about">
         <div class="container">
           <div class="about-content">
 
@@ -75,8 +87,7 @@
               <div class="about-text">
                 <p class="about-me"> About Me</p>
                 <h2> Dedicated IT Support Specialist</h2>
-                <p>I provide reliable IT support, troubleshoot technical issues,
-                   and help businesses maintain secure and efficient systems. 
+                <p>Bilingual (English/French) IT Support and Network Administrator with over 6 years of hands-on experience in technical support, system administration and network operations. Proven ability to troubleshoot complex IT issues, manage large-scale user environments and ensure system reliability. Skilled in Windows and Linux administration, cloud technologies (Azure, AWS, GCP) and customer-focused service delivery. Certified in Microsoft Azure Fundamentals (AZ-900). Motivated to contribute to a stable and growing organization with strong technical and communication skills 
                 </p>
                 <a href="#" class="about-btn"> Learn More</a>
               </div>
@@ -85,7 +96,7 @@
       </section>
 
       <!-- skill section  -->
-      <section class="skills">
+      <section id="skills" class="skills">
         <div class="container">
           <h2 class="section-title">My Skills</h2>
 
@@ -117,7 +128,7 @@
       </section>
 
       <!-- projects section  -->
-      <section class="projects">
+      <section id="project" class="projects">
         <div class=" container">
           <h2 class="section-title">Featured Projects</h2>
           <div class="projects-cards">
@@ -145,6 +156,58 @@
           </div>
 
         </div>
+      </section>
+      <section id="home" class="contact">
+        <div class="container">
+
+    <div class="section-title">
+      <h2>Contact Me</h2>
+    </div>
+
+    <div class="contact-wrapper">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-info">
+        <h3>Let's Work Together</h3>
+        <p>
+          Have a project, a question, or need IT support? Send me a message and I will get back to you as soon as possible.
+        </p>
+
+        <div class="info-item">
+          <span>📍</span>
+          <p>Toronto, Canada</p>
+        </div>
+
+        <div class="info-item">
+          <span>📧</span>
+          <p>mazambou@gmail.com</p>
+        </div>
+
+        <div class="info-item">
+          <span>📞</span>
+          <p>+1 xxx-xxx-xxxx</p>
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-form">
+        <h3>Contact Me</h3>
+
+        <div class="form-row">
+          <input type="text" placeholder="Full Name">
+          <input type="email" placeholder="Email Address">
+        </div>
+
+        <input type="text" placeholder="Subject">
+
+        <textarea rows="5" placeholder="Write your message here..."></textarea>
+
+        <button>Send Message</button>
+      </div>
+
+    </div>
+  </div>
+
       </section>
     </main>
 
