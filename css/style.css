@@ -179,7 +179,7 @@ nav a.active::after {
   align-items: center;
 }
 .about-image img{
-  width: 90%;
+  width: 95%;
   border-radius: 16px;
 }
 .about-text h2{
@@ -189,7 +189,9 @@ nav a.active::after {
 .about-text p{
   margin-bottom: 25px;
   line-height: 1.6;
-  font-size: 1rem;
+  font-size: 1.2rem;
+  text-align: justify;
+  text-indent: 60px;
 }
 .about-btn{
   display: inline-block;
@@ -234,11 +236,6 @@ nav a.active::after {
   color: #1e293b;
   white-space: nowrap;
 }
-
-
-
-
-
 
 .skill-card{
   background-color: #ffffff;
@@ -377,7 +374,7 @@ nav a.active::after {
   gap: 15px;
 }
 
-/* Bouton */
+/* Button */
 .contact-form button {
   width: 100%;
   padding: 15px;
@@ -392,4 +389,50 @@ nav a.active::after {
 
 .contact-form button:hover {
   background: #112a70;
+}
+
+/* responsivity */
+
+@media (max-width: 992px) {
+  /* Reduce the font size in the hero */
+  .hero-title h1 {
+    font-size: 3rem;
+  }
+  .cards .container,
+  .projects-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .skills .container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .about-image img {
+    width: 100%;
+  }
+}
+
+/* Small screens (mobile) */
+@media (max-width: 600px) {
+  header .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hero-title h1 {
+    font-size: 2.5rem;
+  }
+  .cards .container,
+  .projects-cards,
+  .skills .container {
+    grid-template-columns: 1fr;
+  }
+  .contact-wrapper {
+    grid-template-columns: 1fr;
+  }
 }
