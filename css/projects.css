@@ -1,0 +1,57 @@
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+.project-card .text-link {
+  margin-top: auto;
+  padding-top: 18px;
+}
+.project-number {
+  color: #a3b1c5;
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  margin-bottom: 22px;
+}
+.project-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 0.5fr);
+  gap: 46px;
+  align-items: start;
+}
+.project-body h2 {
+  margin: 38px 0 10px;
+  font-size: 1.8rem;
+}
+.project-body h2:first-child {
+  margin-top: 0;
+}
+.project-body p,
+.project-body li {
+  color: var(--muted);
+}
+.project-body ul {
+  padding-left: 22px;
+}
+.project-sidebar {
+  position: sticky;
+  top: 104px;
+}
+.project-sidebar dl {
+  display: grid;
+  gap: 18px;
+}
+.project-sidebar dt {
+  font-weight: 800;
+}
+.project-sidebar dd {
+  color: var(--muted);
+}
+@media (max-width: 750px) {
+  .project-layout {
+    grid-template-columns: 1fr;
+  }
+  .project-sidebar {
+    position: static;
+  }
+}
